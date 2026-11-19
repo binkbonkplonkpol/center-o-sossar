@@ -1,6 +1,6 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-11-12T10:13:01+00:00",
+ "uppdaterad": "2026-11-19T04:12:21+00:00",
  "partier": [
   "S",
   "C",
@@ -340,6 +340,53 @@
    },
    "titel": "En grundlagsskyddad aborträtt samt utökade möjligheter att begränsa föreningsfriheten och rätten till medborgarskap (vilande grundlagsförslag)",
    "html": "https://data.riksdagen.se/dokument/HE01KU9"
+  },
+  {
+   "id": "AAFED836-B59B-4B51-A085-505D44E3AE4D",
+   "rm": "2026/27",
+   "datum": "2026-11-12",
+   "bet": "AU3",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01AU3",
+   "xml": "https://data.riksdagen.se/votering/AAFED836-B59B-4B51-A085-505D44E3AE4D",
+   "S": {
+    "Ja": 96,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 23,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 26,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 4,
+    "position": "Ja"
+   },
+   "MP": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 0,
+    "Nej": 61,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Nej"
+   },
+   "titel": "Riksrevisionens rapport om statens arbete för att motverka risker för etnisk diskriminering vid myndigheters beslut",
+   "html": "https://data.riksdagen.se/dokument/HE01AU3"
   }
  ]
 }
