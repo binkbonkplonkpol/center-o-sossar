@@ -1,6 +1,6 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-11-19T04:12:21+00:00",
+ "uppdaterad": "2026-11-26T04:20:09+00:00",
  "partier": [
   "S",
   "C",
@@ -387,6 +387,382 @@
    },
    "titel": "Riksrevisionens rapport om statens arbete för att motverka risker för etnisk diskriminering vid myndigheters beslut",
    "html": "https://data.riksdagen.se/dokument/HE01AU3"
+  },
+  {
+   "id": "EF32EEF2-7A08-421D-80E9-487AEACBEC37",
+   "rm": "2026/27",
+   "datum": "2026-11-19",
+   "bet": "CU2",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01CU2",
+   "xml": "https://data.riksdagen.se/votering/EF32EEF2-7A08-421D-80E9-487AEACBEC37",
+   "S": {
+    "Ja": 88,
+    "Nej": 1,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "SD": {
+    "Ja": 55,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "titel": "Stärkt trygghet i bostadsrätter",
+   "html": "https://data.riksdagen.se/dokument/HE01CU2"
+  },
+  {
+   "id": "97AF6351-33EC-4C97-A33E-E94E81C4D690",
+   "rm": "2026/27",
+   "datum": "2026-11-19",
+   "bet": "CU2",
+   "punkt": "3",
+   "avser": "sakfrågan",
+   "dok_id": "HE01CU2",
+   "xml": "https://data.riksdagen.se/votering/97AF6351-33EC-4C97-A33E-E94E81C4D690",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 27,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Stärkt trygghet i bostadsrätter",
+   "html": "https://data.riksdagen.se/dokument/HE01CU2"
+  },
+  {
+   "id": "F6B74393-2B7F-47FD-A3D7-4ED641E6776B",
+   "rm": "2026/27",
+   "datum": "2026-11-20",
+   "bet": "JuU9",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01JuU9",
+   "xml": "https://data.riksdagen.se/votering/F6B74393-2B7F-47FD-A3D7-4ED641E6776B",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 26,
+    "Avstår": 0,
+    "Frånvarande": 4,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "SD": {
+    "Ja": 55,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "titel": "Ett nytt brott och andra åtgärder mot människohandel",
+   "html": "https://data.riksdagen.se/dokument/HE01JuU9"
+  },
+  {
+   "id": "CB04DA35-9E17-4158-8EE6-D59BDE67D402",
+   "rm": "2026/27",
+   "datum": "2026-11-20",
+   "bet": "JuU9",
+   "punkt": "3",
+   "avser": "sakfrågan",
+   "dok_id": "HE01JuU9",
+   "xml": "https://data.riksdagen.se/votering/CB04DA35-9E17-4158-8EE6-D59BDE67D402",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 1,
+    "Nej": 0,
+    "Avstår": 26,
+    "Frånvarande": 3,
+    "position": "Avstår"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 0,
+    "Avstår": 20,
+    "Frånvarande": 2,
+    "position": "Avstår"
+   },
+   "SD": {
+    "Ja": 0,
+    "Nej": 54,
+    "Avstår": 1,
+    "Frånvarande": 7,
+    "position": "Nej"
+   },
+   "titel": "Ett nytt brott och andra åtgärder mot människohandel",
+   "html": "https://data.riksdagen.se/dokument/HE01JuU9"
+  },
+  {
+   "id": "B4397699-5B2D-4585-8107-059508F80F7B",
+   "rm": "2026/27",
+   "datum": "2026-11-18",
+   "bet": "KrU3",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01KrU3",
+   "xml": "https://data.riksdagen.se/votering/B4397699-5B2D-4585-8107-059508F80F7B",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 3,
+    "Nej": 1,
+    "Avstår": 23,
+    "Frånvarande": 3,
+    "position": "Avstår"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "SD": {
+    "Ja": 55,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "titel": "Ny politisk inriktning för ett starkare filmland",
+   "html": "https://data.riksdagen.se/dokument/HE01KrU3"
+  },
+  {
+   "id": "91EBF5B0-E95C-42DB-A2F4-499E158A98E9",
+   "rm": "2026/27",
+   "datum": "2026-11-18",
+   "bet": "KrU3",
+   "punkt": "3",
+   "avser": "sakfrågan",
+   "dok_id": "HE01KrU3",
+   "xml": "https://data.riksdagen.se/votering/91EBF5B0-E95C-42DB-A2F4-499E158A98E9",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 1,
+    "Nej": 0,
+    "Avstår": 26,
+    "Frånvarande": 3,
+    "position": "Avstår"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "SD": {
+    "Ja": 55,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "titel": "Ny politisk inriktning för ett starkare filmland",
+   "html": "https://data.riksdagen.se/dokument/HE01KrU3"
+  },
+  {
+   "id": "68DF2A4B-1362-4317-91C9-93DB45371F2D",
+   "rm": "2026/27",
+   "datum": "2026-11-18",
+   "bet": "SoU3",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01SoU3",
+   "xml": "https://data.riksdagen.se/votering/68DF2A4B-1362-4317-91C9-93DB45371F2D",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 26,
+    "Nej": 1,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "MP": {
+    "Ja": 18,
+    "Nej": 1,
+    "Avstår": 1,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 1,
+    "Nej": 54,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Nej"
+   },
+   "titel": "En förändrad abortlag",
+   "html": "https://data.riksdagen.se/dokument/HE01SoU3"
+  },
+  {
+   "id": "198C54F6-8324-4E75-8447-EF6473E66A9A",
+   "rm": "2026/27",
+   "datum": "2026-11-18",
+   "bet": "SoU3",
+   "punkt": "3",
+   "avser": "sakfrågan",
+   "dok_id": "HE01SoU3",
+   "xml": "https://data.riksdagen.se/votering/198C54F6-8324-4E75-8447-EF6473E66A9A",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 27,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "MP": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 0,
+    "Nej": 55,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Nej"
+   },
+   "titel": "En förändrad abortlag",
+   "html": "https://data.riksdagen.se/dokument/HE01SoU3"
   }
  ]
 }
