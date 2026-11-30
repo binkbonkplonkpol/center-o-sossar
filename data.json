@@ -1,11 +1,15 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-11-26T04:20:09+00:00",
+ "uppdaterad": "2026-11-30T09:24:14+00:00",
+ "kontrollerad": "2026-11-30T09:24:14+00:00",
  "partier": [
   "S",
-  "C",
   "V",
   "MP",
+  "C",
+  "L",
+  "KD",
+  "M",
   "SD"
  ],
  "riksmoten": [
@@ -28,13 +32,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 0,
-    "Nej": 25,
-    "Avstår": 0,
-    "Frånvarande": 0,
-    "position": "Nej"
-   },
    "V": {
     "Ja": 0,
     "Nej": 29,
@@ -47,6 +44,34 @@
     "Nej": 21,
     "Avstår": 0,
     "Frånvarande": 1,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 0,
+    "Nej": 25,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "L": {
+    "Ja": 0,
+    "Nej": 19,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "KD": {
+    "Ja": 0,
+    "Nej": 22,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "M": {
+    "Ja": 0,
+    "Nej": 70,
+    "Avstår": 0,
+    "Frånvarande": 0,
     "position": "Nej"
    },
    "SD": {
@@ -75,13 +100,6 @@
     "Frånvarande": 0,
     "position": "Nej"
    },
-   "C": {
-    "Ja": 25,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 0,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 0,
     "Nej": 30,
@@ -92,6 +110,34 @@
    "MP": {
     "Ja": 0,
     "Nej": 22,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 25,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 0,
+    "Nej": 19,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "KD": {
+    "Ja": 0,
+    "Nej": 22,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "M": {
+    "Ja": 0,
+    "Nej": 70,
     "Avstår": 0,
     "Frånvarande": 0,
     "position": "Nej"
@@ -122,13 +168,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 25,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 0,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 0,
     "Nej": 30,
@@ -138,6 +177,34 @@
    },
    "MP": {
     "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 25,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 70,
     "Nej": 0,
     "Avstår": 0,
     "Frånvarande": 0,
@@ -169,13 +236,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 25,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 0,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 30,
     "Nej": 0,
@@ -185,6 +245,34 @@
    },
    "MP": {
     "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 25,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 70,
     "Nej": 0,
     "Avstår": 0,
     "Frånvarande": 0,
@@ -216,13 +304,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 23,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 2,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 30,
     "Nej": 0,
@@ -236,6 +317,34 @@
     "Avstår": 0,
     "Frånvarande": 1,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 23,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 21,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 69,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 61,
@@ -263,13 +372,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 23,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 2,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 30,
     "Nej": 0,
@@ -282,6 +384,34 @@
     "Nej": 1,
     "Avstår": 0,
     "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 23,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 21,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 69,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
     "position": "Ja"
    },
    "SD": {
@@ -310,13 +440,6 @@
     "Frånvarande": 0,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 23,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 2,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 0,
     "Nej": 30,
@@ -330,6 +453,34 @@
     "Avstår": 0,
     "Frånvarande": 1,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 23,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 21,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 69,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 61,
@@ -357,13 +508,6 @@
     "Frånvarande": 3,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 23,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 2,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 26,
     "Nej": 0,
@@ -373,6 +517,34 @@
    },
    "MP": {
     "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 23,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 21,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 1,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 68,
     "Nej": 0,
     "Avstår": 0,
     "Frånvarande": 2,
@@ -404,13 +576,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 0,
     "Nej": 27,
@@ -424,6 +589,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 62,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 8,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 55,
@@ -451,13 +644,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 27,
     "Nej": 0,
@@ -471,6 +657,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 53,
@@ -498,13 +712,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 0,
     "Nej": 26,
@@ -518,6 +725,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 55,
@@ -545,13 +780,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 1,
     "Nej": 0,
@@ -565,6 +793,34 @@
     "Avstår": 20,
     "Frånvarande": 2,
     "position": "Avstår"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 0,
@@ -592,13 +848,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 3,
     "Nej": 1,
@@ -612,6 +861,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 55,
@@ -639,13 +916,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 1,
     "Nej": 0,
@@ -659,6 +929,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
    },
    "SD": {
     "Ja": 55,
@@ -686,13 +984,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 26,
     "Nej": 1,
@@ -706,6 +997,34 @@
     "Avstår": 1,
     "Frånvarande": 2,
     "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 0,
+    "Nej": 17,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "KD": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "M": {
+    "Ja": 0,
+    "Nej": 62,
+    "Avstår": 1,
+    "Frånvarande": 7,
+    "position": "Nej"
    },
    "SD": {
     "Ja": 1,
@@ -733,13 +1052,6 @@
     "Frånvarande": 10,
     "position": "Ja"
    },
-   "C": {
-    "Ja": 22,
-    "Nej": 0,
-    "Avstår": 0,
-    "Frånvarande": 3,
-    "position": "Ja"
-   },
    "V": {
     "Ja": 27,
     "Nej": 0,
@@ -753,6 +1065,34 @@
     "Avstår": 0,
     "Frånvarande": 2,
     "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 0,
+    "Nej": 17,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "KD": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "M": {
+    "Ja": 0,
+    "Nej": 63,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Nej"
    },
    "SD": {
     "Ja": 0,
