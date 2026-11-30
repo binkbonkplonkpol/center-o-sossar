@@ -2,7 +2,7 @@
 
 *Svenska först, English below.*
 
-En statisk webbsida som visar hur Socialdemokraterna (S), Vänsterpartiet (V), Miljöpartiet (MP), Centerpartiet (C) och Sverigedemokraterna (SD) röstar i riksdagens voteringar, från riksmötet 2026/27 och framåt.
+En statisk webbsida som visar hur Socialdemokraterna (S), Vänsterpartiet (V), Miljöpartiet (MP), Centerpartiet (C), Liberalerna (L), Kristdemokraterna (KD), Moderaterna (M) och Sverigedemokraterna (SD) röstar i riksdagens voteringar, från riksmötet 2026/27 och framåt.
 
 ## Byggt med Claude
 
@@ -20,7 +20,9 @@ Den här sidan och koden i repot är byggda i samarbete med [Claude](https://cla
 | Röstar med SD | S, V och MP röstar lika, C röstar med SD |
 | Blandad röstning | S, V och MP röstar inte lika |
 
-Ett partis position är det alternativ (Ja, Nej eller Avstår) som flest av partiets ledamöter röstade på. Frånvarande räknas inte in.
+L, KD och M visas för jämförelsens skull men påverkar inte kategorierna, som bara bygger på S, V, MP, C och SD.
+
+Ett partis position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in. Om mindre än 80 % röstade åt samma håll räknas partiet som splittrat. Tröskeln styrs av `TROSKEL_PROCENT` i `index.html`.
 
 ## Begränsningar
 

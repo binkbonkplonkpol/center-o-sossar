@@ -48,14 +48,16 @@
   /* Remsan: en kolumn per votering, en rad per parti, och en markering under */
   .strip-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
                 padding: 1rem; display: grid; grid-template-columns: 2.6rem 1fr; gap: .5rem; }
-  .rowlabels { display: grid; grid-template-rows: repeat(5, 20px); gap: 4px; padding-top: 6px;
+  .rowlabels { display: grid; grid-template-rows: 20px 20px 20px 32px 20px 20px 20px 32px 20px; gap: 4px; padding-top: 6px;
                font-weight: 700; font-size: .85rem; }
   .rowlabels div { display: flex; align-items: center; }
   .scroller { overflow-x: auto; padding: 6px 6px .75rem; }
   .strip { display: grid; grid-auto-flow: column; grid-auto-columns: max-content; gap: 4px 9px;
-           grid-template-rows: repeat(5, 20px) 8px; width: max-content; }
+           grid-template-rows: 20px 20px 20px 32px 20px 20px 20px 32px 20px 8px; width: max-content; }
   .cell { all: unset; box-sizing: border-box; width: 16px; height: 20px; cursor: pointer;
           border: 2px solid var(--ink); border-radius: 2px; }
+  .cell.sekt { align-self: end; }
+  .rowlabels .sekt { align-self: end; height: 20px; }
   .cell:hover { box-shadow: 0 0 0 3px var(--sel); }
   .cell:focus-visible { outline: 3px solid var(--sel); outline-offset: 2px; }
   .cell[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 5px var(--sel); position: relative; z-index: 1; }
@@ -103,15 +105,15 @@
   <p class="lead" id="sammanfattning">Hämtar data …</p>
 
   <div class="info">
-    <p>Den här sidan är till för att visa hur Centerpartiet skulle göra sig beroende av Sverigedemokraterna eller fälla progressiva förslag med de andra borgerliga partierna om de ingår i en borgerlig regering eller trycker fram en svag S-regering.</p>
-    <p>Ännu har inte Centerpartiet tagit ett beslut om hur de ställer sig i regeringsfrågan. Ta kontakt med <a href="https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/centerpartiet/" target="_blank" rel="noopener">din riksdagsledamot från Centerpartiet</a> om du vill uttrycka din åsikt kring att göra sig beroende av Sverigedemokraterna.</p>
+    <p>Den 29 november beslutade Centerpartiets förtroenderåd att stödja och ingå i en moderatledd regering, beroende av Sverigedemokraterna. Den 30 november prövas Ulf Kristersson som statsminister i riksdagen.</p>
+    <p>Centerpartiet lovade i sin valrörelse att aldrig göra sig beroende av Sverigedemokraterna. Ta kontakt med <a href="https://www.riksdagen.se/sv/ledamoter-och-partier/partierna/centerpartiet/" target="_blank" rel="noopener">din riksdagsledamot från Centerpartiet</a> för att uttrycka ditt missnöje. <span class="muted">(<a href="https://www.svt.se/nyheter/inrikes/centerpartiet-sager-ja-till-ulf-kristersson-m" target="_blank" rel="noopener">SVT</a>)</span></p>
   </div>
 
   <div class="legend" aria-label="Teckenförklaring">
     <span><i class="cell ja"></i> Ja</span>
     <span><i class="cell nej"></i> Nej</span>
     <span><i class="cell avstar"></i> Avstår</span>
-    <span><i class="cell ingen"></i> Ingen tydlig position</span>
+    <span><i class="cell ingen"></i> Splittrat eller ingen röst</span>
     <span><i class="mark diff"></i> Olika position</span>
     <span><i class="mark sd"></i> Röstar med SD</span>
     <span><i class="mark bland"></i> Blandad röstning</span>
@@ -121,28 +123,40 @@
   <div id="innehall"></div>
 
   <footer>
-    <p>Partiets position är det alternativ (Ja, Nej eller Avstår) som flest av partiets ledamöter röstade på i voteringen.
-       Frånvarande räknas inte in. Delad position betyder lika många på de två vanligaste alternativen.</p>
+    <p>Partiets position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in.
+       Om mindre än 80 % röstade åt samma håll, alltså mer än 20 % avviker, räknas partiet som splittrat.</p>
     <p>Markeringen under varje votering: ingen markering när S, C, V och MP röstar lika. <em>Olika position</em> när S, V och MP röstar lika men C annorlunda.
        <em>Röstar med SD</em> när S, V och MP röstar lika och C röstar med SD. <em>Blandad röstning</em> när S, V och MP inte röstar lika.
-       Voteringar där något av S, C, V eller MP saknar tydlig position räknas inte med.</p>
+       Voteringar där något av S, C, V eller MP är splittrat eller saknar röster räknas inte med.</p>
     <p>Siffrorna i tabellen visar hur många av partiets avgivna röster som gick till partiets position, till exempel “Ja (98/99)”. Länken <em>Röstsiffror</em> går till riksdagens egen sida för voteringen med röster per parti och per ledamot.</p>
+    <p>L, KD och M visas för jämförelsens skull men påverkar inte markeringarna, som bara bygger på S, V, MP, C och SD.</p>
     <p>Endast huvudvoteringar ingår, och beslut som fattats utan votering syns inte.</p>
     <p>Datan hämtas automatiskt från Riksdagens öppna data (API). Sidan gör ingen bedömning av vilken typ av votering det gäller, till exempel om det är en sakfråga eller en formell omröstning. Informationen ska därför ses som en fingervisning.</p>
-    <p>Källa: Sveriges riksdag. Sidan drivs inte av Sveriges riksdag. Senast uppdaterad: <span id="uppdaterad">–</span>.</p>
+    <p>Källa: Sveriges riksdag. Sidan drivs inte av Sveriges riksdag. Datan senast ändrad: <span id="uppdaterad">–</span>. Senast kontrollerad mot Riksdagens API: <span id="kontrollerad">–</span>.</p>
     <p>Sidan är byggd med hjälp av Claude, en AI-assistent från Anthropic.</p>
   </footer>
 </main>
 
 <script>
-const PARTIER = ["S", "V", "MP", "C", "SD"];
+const PARTIER = ["S", "V", "MP", "C", "L", "KD", "M", "SD"];
+// Ett parti har en position om minst 80 % av de avgivna rösterna (Ja, Nej, Avstår) gick åt samma håll.
+const TROSKEL_PROCENT = 80;
+function berakna(c) {
+  const avg = c.Ja + c.Nej + c["Avstår"];
+  if (!avg) return null;
+  const topp = Math.max(c.Ja, c.Nej, c["Avstår"]);
+  if (topp * 100 < TROSKEL_PROCENT * avg) return "Splittrat";
+  return topp === c.Ja ? "Ja" : topp === c.Nej ? "Nej" : "Avstår";
+}
+// Första partiet i en ny sektion: rödgröna (S, V, MP) | mitten-höger (C, L, KD, M) | SD
+const SEKTIONSSTART = new Set(["C", "SD"]);
 const POSKLASS = { "Ja": "ja", "Nej": "nej", "Avstår": "avstar" };
 const KAT = {
   lika:    { namn: "Alla lika",        besk: "S, C, V och MP röstar lika",                                  klass: "lika" },
   olika:   { namn: "Olika position",   besk: "S, V och MP röstar lika, C annorlunda",                       klass: "diff" },
   sd:      { namn: "Röstar med SD",    besk: "S, V och MP röstar lika, C röstar med SD",                   klass: "sd" },
   blandad: { namn: "Blandad röstning", besk: "S, V och MP röstar inte lika",                                klass: "bland" },
-  ej:      { namn: "Ej jämförbar",     besk: "Något av S, C, V eller MP saknar tydlig position",            klass: "ej" },
+  ej:      { namn: "Ej jämförbar",     besk: "Något av S, C, V eller MP är splittrat eller saknar röster",            klass: "ej" },
 };
 const MANADER = ["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
 
@@ -170,7 +184,7 @@ const pos = (x, p) => (x[p] && x[p].position) || null;
 // Kort text med röstsiffror, t.ex. "Ja (98/99)".
 function kort(c) {
   if (!c || !c.position) return "–";
-  if (c.position === "Delad") return "Delad";
+  if (c.position === "Splittrat") return "Splittrat";
   return `${c.position} (${c[c.position]}/${c.Ja + c.Nej + c["Avstår"]})`;
 }
 const klass = (x, p) => POSKLASS[pos(x, p)] || "ingen";
@@ -180,7 +194,7 @@ function beskriv(c) {
   if (!c) return "Saknas";
   const avg = c.Ja + c.Nej + c["Avstår"];
   if (!c.position) return "Ingen röstade";
-  if (c.position === "Delad") return `Delad (Ja ${c.Ja}, Nej ${c.Nej}, Avstår ${c["Avstår"]})`;
+  if (c.position === "Splittrat") return `Splittrat (Ja ${c.Ja}, Nej ${c.Nej}, Avstår ${c["Avstår"]})`;
   return `${c.position}, ${c[c.position]} av ${avg}`;
 }
 
@@ -215,8 +229,11 @@ async function start() {
       "Kunde inte läsa data.json. Om du öppnat filen direkt från disken: starta en lokal server med “python -m http.server”.";
     return;
   }
-  document.getElementById("uppdaterad").textContent =
-    data.uppdaterad ? new Date(data.uppdaterad).toLocaleString("sv-SE") : "ännu inte";
+  const tid = t => t ? new Date(t).toLocaleString("sv-SE", { dateStyle: "short", timeStyle: "short" }) : "ännu inte";
+  // Positionen räknas om här så att tröskeln gäller direkt, oavsett vad data.json innehåller.
+  data.voteringar.forEach(x => PARTIER.forEach(p => { if (x[p]) x[p].position = berakna(x[p]); }));
+  document.getElementById("uppdaterad").textContent = tid(data.uppdaterad);
+  document.getElementById("kontrollerad").textContent = tid(data.kontrollerad || data.uppdaterad);
   rita();
 }
 
@@ -263,7 +280,7 @@ function rita() {
   const strip = el("div", { class: "strip", role: "group", "aria-label": "Voteringar sorterade efter markering" });
   visad.forEach((x, i) => {
     const celler = PARTIER.map(p => {
-      const b = el("button", { class: `cell ${klass(x, p)}`, type: "button", "aria-pressed": "false",
+      const b = el("button", { class: `cell ${klass(x, p)}${SEKTIONSSTART.has(p) ? " sekt" : ""}`, type: "button", "aria-pressed": "false",
         "aria-label": `${namn(x)}: ${p} ${beskriv(x[p])}`, title: namn(x) });
       b.addEventListener("click", () => välj(i, strip));
       return b;
@@ -272,7 +289,7 @@ function rita() {
     const nytt = i > 0 && PRIO[visad[i - 1].kat] !== PRIO[x.kat];
     [...celler, m].forEach(t => { if (nytt) t.style.marginLeft = "14px"; strip.append(t); });
   });
-  const labels = el("div", { class: "rowlabels" }, ...PARTIER.map(p => el("div", { text: p })));
+  const labels = el("div", { class: "rowlabels" }, ...PARTIER.map(p => el("div", { class: SEKTIONSSTART.has(p) ? "sekt" : "", text: p })));
   ut.append(el("div", { class: "strip-wrap" }, labels, el("div", { class: "scroller" }, strip)));
   ut.append(el("div", { class: "detail", id: "detalj", "aria-live": "polite" },
     el("span", { class: "muted", text: "Välj en votering i remsan för att se hur många ledamöter som röstade hur." })));
@@ -286,7 +303,7 @@ function rita() {
     el("td", { text: antal(k) }), el("td", { text: procent(antal(k)) }),
     el("td", { class: "muted", text: KAT[k].besk })))));
   ut.append(el("div", { class: "tablewrap" }, kt));
-  if (antal("ej")) ut.append(el("p", { class: "muted", text: `${antal("ej")} voteringar saknar tydlig position för något av S, C, V eller MP och räknas inte med.` }));
+  if (antal("ej")) ut.append(el("p", { class: "muted", text: `${antal("ej")} voteringar där något av S, C, V eller MP är splittrat eller saknar röster räknas inte med.` }));
 
   // Per riksmöte
   if (rms.length > 1) {

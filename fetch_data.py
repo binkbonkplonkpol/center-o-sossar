@@ -1,5 +1,5 @@
 """
-Hämtar voteringsdata för S, C, V, MP och SD från Sveriges riksdag
+Hämtar voteringsdata för S, V, MP, C, L, KD, M och SD från Sveriges riksdag
 (data.riksdagen.se) och skriver data.json. Endast standardbiblioteket används.
 
 Källa: Sveriges riksdag
@@ -13,7 +13,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 BASE = "https://data.riksdagen.se/voteringlista/"
-PARTIER = ["S", "C", "V", "MP", "SD"]
+PARTIER = ["S", "V", "MP", "C", "L", "KD", "M", "SD"]
 KARNA = ["S", "C"]              # en votering tas med om dessa båda finns
 FORSTA_RIKSMOTE = 2026          # 2026/27
 SISTA_RIKSMOTE = 2029           # 2029/30 (mandatperiodens sista)
@@ -173,13 +173,18 @@ def main():
     print(f"Titlar: {nya} nya, {fel} misslyckade.")
 
     # Skriv bara om innehållet ändrats, så att inga onödiga commits skapas.
+    nu = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     if gammal.get("voteringar") == alla:
-        print("Ingen förändring.")
+        # Datan är oförändrad, men vi noterar att kontrollen gjordes.
+        gammal["kontrollerad"] = nu
+        UT.write_text(json.dumps(gammal, ensure_ascii=False, indent=1), encoding="utf-8")
+        print("Ingen förändring i voteringarna. Kontrolltid uppdaterad.")
         return
 
     UT.write_text(json.dumps({
         "kalla": "Sveriges riksdag",
-        "uppdaterad": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "uppdaterad": nu,
+        "kontrollerad": nu,
         "partier": PARTIER,
         "riksmoten": riksmoten(),
         "voteringar": alla,
