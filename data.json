@@ -1,7 +1,7 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-11-30T09:24:14+00:00",
- "kontrollerad": "2026-11-30T09:24:14+00:00",
+ "uppdaterad": "2026-11-30T13:45:50+00:00",
+ "kontrollerad": "2026-11-30T13:45:50+00:00",
  "partier": [
   "S",
   "V",
@@ -1103,6 +1103,74 @@
    },
    "titel": "En förändrad abortlag",
    "html": "https://data.riksdagen.se/dokument/HE01SoU3"
+  },
+  {
+   "id": "7FB43D2B-8153-4CCF-A955-C34FE9CC5AFC",
+   "rm": "2026/27",
+   "datum": "2026-11-30",
+   "bet": "1130-1",
+   "punkt": "0",
+   "avser": "frågan",
+   "dok_id": "HE191130-1",
+   "xml": "https://data.riksdagen.se/votering/7FB43D2B-8153-4CCF-A955-C34FE9CC5AFC",
+   "S": {
+    "Ja": 0,
+    "Nej": 99,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 30,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 22,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 16,
+    "Nej": 7,
+    "Avstår": 2,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 19,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 70,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 0,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 0,
+    "Nej": 0,
+    "Avstår": 61,
+    "Frånvarande": 1,
+    "position": "Avstår"
+   },
+   "titel": "Omröstning: Prövning av talmannens förslag till statsminister den 30 november",
+   "html": "https://data.riksdagen.se/dokument/HE191130-1"
   }
  ]
 }
