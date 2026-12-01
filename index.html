@@ -10,14 +10,14 @@
 <style>
   :root {
     --bg: #f3f4f6; --surface: #ffffff; --ink: #15181e; --muted: #5b6470; --line: #d5d9df;
-    --ja: #1f9d55; --nej: #d92d3f; --avstar: #f0c419; --sel: #1d5fd1;
+    --ja: #1f9d55; --nej: #d92d3f; --splitt: #f07a10; --gra: #7b8491; --avstar: #f0c419; --sel: #1d5fd1;
     --diff: #f07a10; --sd: #c1121f; --bland: #f0c419;
     --cgron: #009933; --brun: #7a4a21;
     box-sizing: border-box;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #14171c; --surface: #1c2027; --ink: #eceef2; --muted: #9aa3b0; --line: #343a44;
-            --ja: #3ecf79; --nej: #ff5a6e; --avstar: #f5d142; --sel: #6db3ff;
+            --ja: #3ecf79; --nej: #ff5a6e; --splitt: #ff9a3c; --gra: #9aa3b0; --avstar: #f5d142; --sel: #6db3ff;
             --diff: #ff9a3c; --sd: #ff4d5e; --bland: #f5d142;
             --cgron: #1fb44f; --brun: #c4915f; }
   }
@@ -62,8 +62,11 @@
   .cell:focus-visible { outline: 3px solid var(--sel); outline-offset: 2px; }
   .cell[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 5px var(--sel); position: relative; z-index: 1; }
   .ja { background: var(--ja); border-color: var(--ja); }
-  .nej { border-color: var(--nej);
-         background: repeating-linear-gradient(135deg, var(--nej) 0 4px, color-mix(in srgb, var(--nej) 55%, var(--surface)) 4px 8px); }
+  .nej { background: var(--nej); border-color: var(--nej); }
+  .splitt { border-color: var(--splitt);
+            background: repeating-linear-gradient(135deg, var(--splitt) 0 4px, color-mix(in srgb, var(--splitt) 45%, var(--surface)) 4px 8px); }
+  .stor { border-color: var(--gra);
+          background: repeating-linear-gradient(135deg, var(--gra) 0 4px, color-mix(in srgb, var(--gra) 45%, var(--surface)) 4px 8px); }
   .avstar { background: var(--avstar); border-color: var(--avstar); }
   .ingen { border-style: dotted; border-color: var(--muted); background: transparent; }
   .mark { height: 8px; border-radius: 4px; }
@@ -113,7 +116,9 @@
     <span><i class="cell ja"></i> Ja</span>
     <span><i class="cell nej"></i> Nej</span>
     <span><i class="cell avstar"></i> Avstår</span>
-    <span><i class="cell ingen"></i> Splittrat eller ingen röst</span>
+    <span><i class="cell ingen"></i> Ingen röst</span>
+    <span><i class="cell splitt"></i> Tydligt splittrat (70–80 %)</span>
+    <span><i class="cell stor"></i> Stor splittring (under 70 %)</span>
     <span><i class="mark diff"></i> C röstar mot rödgröna, men inte med SD</span>
     <span><i class="mark sd"></i> Röstar med SD</span>
     <span><i class="mark bland"></i> Ej enhetlig röstning bland S+V+MP</span>
@@ -124,12 +129,12 @@
 
   <footer>
     <p>Partiets position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in.
-       Om mindre än 80 % röstade åt samma håll, alltså mer än 20 % avviker, räknas partiet som splittrat.</p>
+       Är partiet inte enigt visas det randigt: <em>tydligt splittrat</em> när 70–80 % röstade åt samma håll (orange) och <em>stor splittring</em> när färre än 70 % gjorde det (grå). <em>Ingen röst</em> betyder att ingen i partiet röstade Ja, Nej eller Avstår.</p>
     <p>Markeringen under varje votering: ingen markering när S, C, V och MP röstar lika. <em>C röstar mot rödgröna, men inte med SD</em> när S, V och MP röstar lika men C annorlunda och SD inte röstar som C.
        <em>Röstar med SD</em> när S, V och MP röstar lika och C röstar med SD. <em>Ej enhetlig röstning bland S+V+MP</em> när S, V och MP inte röstar lika.
-       Voteringar där något av S, C, V eller MP är splittrat eller saknar röster räknas inte med.</p>
+       Voteringar där något av S, C, V eller MP är splittrat (under 80 % enighet) eller saknar röster räknas inte med.</p>
     <p>Siffrorna i tabellen visar hur många av partiets avgivna röster som gick till partiets position, till exempel “Ja (98/99)”. Länken <em>Röstsiffror</em> går till riksdagens egen sida för voteringen med röster per parti och per ledamot.</p>
-    <p>L, KD och M visas för jämförelsens skull men påverkar inte markeringarna, som bara bygger på S, V, MP, C och SD.</p>
+    <p>L, KD och M visas för jämförelsens skull men påverkar inte markeringarna, som bara bygger på S, V, MP, C och SD. PL står för partilösa ledamöter (vildar). Raden visas bara om någon ledamot har varit partilös under perioden, och även den påverkar inte markeringarna.</p>
     <p>Endast huvudvoteringar ingår, och beslut som fattats utan votering syns inte.</p>
     <p>Datan hämtas automatiskt från Riksdagens öppna data (API). Sidan gör ingen bedömning av vilken typ av votering det gäller, till exempel om det är en sakfråga eller en formell omröstning. Informationen ska därför ses som en fingervisning.</p>
     <p>Källa: Sveriges riksdag. Sidan drivs inte av Sveriges riksdag. Datan senast ändrad: <span id="uppdaterad">–</span>. Senast kontrollerad mot Riksdagens API: <span id="kontrollerad">–</span>.</p>
@@ -138,25 +143,31 @@
 </main>
 
 <script>
-const PARTIER = ["S", "V", "MP", "C", "L", "KD", "M", "SD"];
+const BAS_PARTIER = ["S", "V", "MP", "C", "L", "KD", "M", "SD"];
+// Partilösa (PL, vildar) läggs till som sista rad först när någon ledamot varit partilös under perioden.
+let PARTIER = BAS_PARTIER;
+const PARTINAMN = { PL: "Partilösa" };
 // Ett parti har en position om minst 80 % av de avgivna rösterna (Ja, Nej, Avstår) gick åt samma håll.
-const TROSKEL_PROCENT = 80;
+const TROSKEL_PROCENT = 80;   // minst så här stor andel åt samma håll = enigt parti
+const TROSKEL_TYDLIG = 70;    // 70 till under 80 % = tydligt splittrat, under 70 % = stor splittring
 function berakna(c) {
   const avg = c.Ja + c.Nej + c["Avstår"];
   if (!avg) return null;
   const topp = Math.max(c.Ja, c.Nej, c["Avstår"]);
-  if (topp * 100 < TROSKEL_PROCENT * avg) return "Splittrat";
+  if (topp * 100 < TROSKEL_TYDLIG * avg) return "Stor splittring";
+  if (topp * 100 < TROSKEL_PROCENT * avg) return "Tydligt splittrat";
   return topp === c.Ja ? "Ja" : topp === c.Nej ? "Nej" : "Avstår";
 }
 // Första partiet i en ny sektion: rödgröna (S, V, MP) | mitten-höger (C, L, KD, M) | SD
-const SEKTIONSSTART = new Set(["C", "SD"]);
-const POSKLASS = { "Ja": "ja", "Nej": "nej", "Avstår": "avstar" };
+const SEKTIONSSTART = new Set(["C", "SD", "PL"]);
+const POSKLASS = { "Ja": "ja", "Nej": "nej", "Avstår": "avstar", "Tydligt splittrat": "splitt", "Stor splittring": "stor" };
+const ARSPLITT = p => p === "Tydligt splittrat" || p === "Stor splittring";
 const KAT = {
   lika:    { namn: "Alla lika",        besk: "S, C, V och MP röstar lika",                                  klass: "lika" },
   olika:   { namn: "C röstar mot rödgröna, men inte med SD",   besk: "S, V och MP röstar lika, C annorlunda och SD röstar inte som C",                       klass: "diff" },
   sd:      { namn: "Röstar med SD",    besk: "S, V och MP röstar lika, C röstar med SD",                   klass: "sd" },
   blandad: { namn: "Ej enhetlig röstning bland S+V+MP", besk: "S, V och MP röstar inte lika",                                klass: "bland" },
-  ej:      { namn: "Ej jämförbar",     besk: "Något av S, C, V eller MP är splittrat eller saknar röster",            klass: "ej" },
+  ej:      { namn: "Ej jämförbar",     besk: "Något av S, C, V eller MP är splittrat (under 80 %) eller saknar röster",            klass: "ej" },
 };
 const MANADER = ["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
 
@@ -184,7 +195,7 @@ const pos = (x, p) => (x[p] && x[p].position) || null;
 // Kort text med röstsiffror, t.ex. "Ja (98/99)".
 function kort(c) {
   if (!c || !c.position) return "–";
-  if (c.position === "Splittrat") return "Splittrat";
+  if (ARSPLITT(c.position)) return c.position;
   return `${c.position} (${c[c.position]}/${c.Ja + c.Nej + c["Avstår"]})`;
 }
 const klass = (x, p) => POSKLASS[pos(x, p)] || "ingen";
@@ -194,7 +205,7 @@ function beskriv(c) {
   if (!c) return "Saknas";
   const avg = c.Ja + c.Nej + c["Avstår"];
   if (!c.position) return "Ingen röstade";
-  if (c.position === "Splittrat") return `Splittrat (Ja ${c.Ja}, Nej ${c.Nej}, Avstår ${c["Avstår"]})`;
+  if (ARSPLITT(c.position)) return `${c.position} (Ja ${c.Ja}, Nej ${c.Nej}, Avstår ${c["Avstår"]})`;
   return `${c.position}, ${c[c.position]} av ${avg}`;
 }
 
@@ -231,6 +242,7 @@ async function start() {
   }
   const tid = t => t ? new Date(t).toLocaleString("sv-SE", { dateStyle: "short", timeStyle: "short" }) : "ännu inte";
   // Positionen räknas om här så att tröskeln gäller direkt, oavsett vad data.json innehåller.
+  if (data.voteringar.some(x => x.PL)) PARTIER = [...BAS_PARTIER, "PL"];
   data.voteringar.forEach(x => PARTIER.forEach(p => { if (x[p]) x[p].position = berakna(x[p]); }));
   document.getElementById("uppdaterad").textContent = tid(data.uppdaterad);
   document.getElementById("kontrollerad").textContent = tid(data.kontrollerad || data.uppdaterad);
@@ -289,7 +301,10 @@ function rita() {
     const nytt = i > 0 && PRIO[visad[i - 1].kat] !== PRIO[x.kat];
     [...celler, m].forEach(t => { if (nytt) t.style.marginLeft = "14px"; strip.append(t); });
   });
-  const labels = el("div", { class: "rowlabels" }, ...PARTIER.map(p => el("div", { class: SEKTIONSSTART.has(p) ? "sekt" : "", text: p })));
+  const radhojder = PARTIER.map(p => SEKTIONSSTART.has(p) ? "32px" : "20px").join(" ");
+  strip.style.gridTemplateRows = radhojder + " 8px";
+  const labels = el("div", { class: "rowlabels", style: `grid-template-rows:${radhojder}` },
+    ...PARTIER.map(p => el("div", { class: SEKTIONSSTART.has(p) ? "sekt" : "", title: PARTINAMN[p] || p, text: p })));
   ut.append(el("div", { class: "strip-wrap" }, labels, el("div", { class: "scroller" }, strip)));
   ut.append(el("div", { class: "detail", id: "detalj", "aria-live": "polite" },
     el("span", { class: "muted", text: "Välj en votering i remsan för att se hur många ledamöter som röstade hur." })));
@@ -303,7 +318,7 @@ function rita() {
     el("td", { text: antal(k) }), el("td", { text: procent(antal(k)) }),
     el("td", { class: "muted", text: KAT[k].besk })))));
   ut.append(el("div", { class: "tablewrap" }, kt));
-  if (antal("ej")) ut.append(el("p", { class: "muted", text: `${antal("ej")} voteringar där något av S, C, V eller MP är splittrat eller saknar röster räknas inte med.` }));
+  if (antal("ej")) ut.append(el("p", { class: "muted", text: `${antal("ej")} voteringar där något av S, C, V eller MP är splittrat (under 80 %) eller saknar röster räknas inte med.` }));
 
   // Per riksmöte
   if (rms.length > 1) {
@@ -363,7 +378,7 @@ function välj(i, strip) {
   const tb = el("table");
   tb.append(el("thead", {}, el("tr", {}, ...["Parti", "Ja", "Nej", "Avstår", "Frånvarande"].map(t => el("th", { text: t })))));
   tb.append(el("tbody", {}, ...PARTIER.filter(p => x[p]).map(p => el("tr", {},
-    el("td", { text: p }), el("td", { text: x[p].Ja }), el("td", { text: x[p].Nej }),
+    el("td", { text: PARTINAMN[p] || p }), el("td", { text: x[p].Ja }), el("td", { text: x[p].Nej }),
     el("td", { text: x[p]["Avstår"] }), el("td", { text: x[p]["Frånvarande"] })))));
   document.getElementById("detalj").replaceChildren(
     el("strong", { text: namn(x) }),

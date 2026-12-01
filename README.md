@@ -20,9 +20,9 @@ Den här sidan och koden i repot är byggda i samarbete med [Claude](https://cla
 | Röstar med SD | S, V och MP röstar lika, C röstar med SD |
 | Ej enhetlig röstning bland S+V+MP | S, V och MP röstar inte lika |
 
-L, KD och M visas för jämförelsens skull men påverkar inte kategorierna, som bara bygger på S, V, MP, C och SD.
+L, KD och M visas för jämförelsens skull men påverkar inte kategorierna, som bara bygger på S, V, MP, C och SD. Partilösa ledamöter (vildar, `parti = "-"` i API:et) hämtas också och visas som en egen rad (PL) när sådana finns.
 
-Ett partis position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in. Om mindre än 80 % röstade åt samma håll räknas partiet som splittrat. Tröskeln styrs av `TROSKEL_PROCENT` i `index.html`.
+Ett partis position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in. Är partiet inte enigt visas det randigt: **tydligt splittrat** när 70–80 % röstade åt samma håll (orange) och **stor splittring** när färre än 70 % gjorde det (grå). **Ingen röst** betyder att ingen röstade Ja, Nej eller Avstår. Tröskelvärdena styrs av `TROSKEL_PROCENT` och `TROSKEL_TYDLIG` i `index.html`.
 
 ## Begränsningar
 
