@@ -28,7 +28,7 @@
   h1 { font-size: clamp(1.8rem, 4.5vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em;
        margin: 0 0 .75rem; font-weight: 700; max-width: 22ch; }
   .t-c { color: var(--cgron); } .t-sv { color: var(--brun); }
-  .klover { width: .8em; height: .8em; color: var(--cgron); vertical-align: -.05em; margin-left: .2em; }
+  .klover { font-size: .85em; margin-left: .2em; }
   .info { max-width: 70ch; margin: 0 0 1.5rem; padding: .9rem 1.1rem; background: var(--surface);
           border: 1px solid var(--line); border-left: 4px solid var(--brun); border-radius: 8px; }
   .info p { margin: 0 0 .75rem; }
@@ -98,13 +98,7 @@
 </head>
 <body>
 <main>
-  <h1><span class="t-c">Center</span><span class="t-sv">sveket</span><svg class="klover" viewBox="-30 -30 60 60" aria-hidden="true" focusable="false">
-    <path d="M0 0C2 10 8 20 16 28" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
-    <g fill="currentColor">
-      <path id="blad" d="M0 0C-4-3-13-8-13-17-13-24-5-26 0-19 5-26 13-24 13-17 13-8 4-3 0 0Z"/>
-      <use href="#blad" transform="rotate(90)"/><use href="#blad" transform="rotate(180)"/><use href="#blad" transform="rotate(270)"/>
-    </g>
-  </svg></h1>
+  <h1><span class="t-c">Center</span><span class="t-sv">sveket</span><span class="klover" aria-hidden="true">🍀</span></h1>
   <p class="lead" id="sammanfattning">Hämtar data …</p>
 
   <div class="info">
