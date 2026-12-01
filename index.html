@@ -80,7 +80,7 @@
   .detail p { margin: .5rem 0 0; }
   table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
   th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line); font-size: .95rem; vertical-align: top; }
-  th { font-weight: 600; color: var(--muted); white-space: nowrap; }
+  th { font-weight: 600; color: var(--muted); }
   .tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
   .tablewrap td:first-child, .tablewrap th:first-child { padding-left: 1rem; }
   .sw { display: inline-block; width: 18px; height: 8px; border-radius: 4px; margin-right: .5rem; vertical-align: middle; }
@@ -114,9 +114,9 @@
     <span><i class="cell nej"></i> Nej</span>
     <span><i class="cell avstar"></i> Avstår</span>
     <span><i class="cell ingen"></i> Splittrat eller ingen röst</span>
-    <span><i class="mark diff"></i> Olika position</span>
+    <span><i class="mark diff"></i> C röstar mot rödgröna, men inte med SD</span>
     <span><i class="mark sd"></i> Röstar med SD</span>
-    <span><i class="mark bland"></i> Blandad röstning</span>
+    <span><i class="mark bland"></i> Ej enhetlig röstning bland S+V+MP</span>
     <span><i class="cell ja" style="box-shadow:0 0 0 2px var(--surface),0 0 0 5px var(--sel);margin:0 4px"></i> Vald votering</span>
   </div>
 
@@ -125,8 +125,8 @@
   <footer>
     <p>Partiets position är det alternativ (Ja, Nej eller Avstår) som minst 80 % av partiets avgivna röster gick till. Frånvarande räknas inte in.
        Om mindre än 80 % röstade åt samma håll, alltså mer än 20 % avviker, räknas partiet som splittrat.</p>
-    <p>Markeringen under varje votering: ingen markering när S, C, V och MP röstar lika. <em>Olika position</em> när S, V och MP röstar lika men C annorlunda.
-       <em>Röstar med SD</em> när S, V och MP röstar lika och C röstar med SD. <em>Blandad röstning</em> när S, V och MP inte röstar lika.
+    <p>Markeringen under varje votering: ingen markering när S, C, V och MP röstar lika. <em>C röstar mot rödgröna, men inte med SD</em> när S, V och MP röstar lika men C annorlunda och SD inte röstar som C.
+       <em>Röstar med SD</em> när S, V och MP röstar lika och C röstar med SD. <em>Ej enhetlig röstning bland S+V+MP</em> när S, V och MP inte röstar lika.
        Voteringar där något av S, C, V eller MP är splittrat eller saknar röster räknas inte med.</p>
     <p>Siffrorna i tabellen visar hur många av partiets avgivna röster som gick till partiets position, till exempel “Ja (98/99)”. Länken <em>Röstsiffror</em> går till riksdagens egen sida för voteringen med röster per parti och per ledamot.</p>
     <p>L, KD och M visas för jämförelsens skull men påverkar inte markeringarna, som bara bygger på S, V, MP, C och SD.</p>
@@ -153,9 +153,9 @@ const SEKTIONSSTART = new Set(["C", "SD"]);
 const POSKLASS = { "Ja": "ja", "Nej": "nej", "Avstår": "avstar" };
 const KAT = {
   lika:    { namn: "Alla lika",        besk: "S, C, V och MP röstar lika",                                  klass: "lika" },
-  olika:   { namn: "Olika position",   besk: "S, V och MP röstar lika, C annorlunda",                       klass: "diff" },
+  olika:   { namn: "C röstar mot rödgröna, men inte med SD",   besk: "S, V och MP röstar lika, C annorlunda och SD röstar inte som C",                       klass: "diff" },
   sd:      { namn: "Röstar med SD",    besk: "S, V och MP röstar lika, C röstar med SD",                   klass: "sd" },
-  blandad: { namn: "Blandad röstning", besk: "S, V och MP röstar inte lika",                                klass: "bland" },
+  blandad: { namn: "Ej enhetlig röstning bland S+V+MP", besk: "S, V och MP röstar inte lika",                                klass: "bland" },
   ej:      { namn: "Ej jämförbar",     besk: "Något av S, C, V eller MP är splittrat eller saknar röster",            klass: "ej" },
 };
 const MANADER = ["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
@@ -270,7 +270,7 @@ function rita() {
     );
   }
 
-  // Remsan: Röstar med SD först, sedan Olika position, Blandad röstning och sist resten.
+  // Remsan: Röstar med SD först, sedan C mot rödgröna utan SD, sedan ej enhetlig röstning och sist resten.
   // Inom varje grupp visas de senaste voteringarna först.
   const PRIO = { sd: 0, olika: 1, blandad: 2, lika: 3, ej: 4 };
   visad = [...v].sort((a, b) =>
@@ -309,7 +309,7 @@ function rita() {
   if (rms.length > 1) {
     ut.append(el("h2", { text: "Per riksmöte" }));
     const pt = el("table");
-    pt.append(el("thead", {}, el("tr", {}, ...["Riksmöte", "Jämförbara", "Alla lika", "Olika position", "Röstar med SD", "Blandad"].map(t => el("th", { text: t })))));
+    pt.append(el("thead", {}, el("tr", {}, ...["Riksmöte", "Jämförbara", "Alla lika", "C röstar mot rödgröna, men inte med SD", "Röstar med SD", "Ej enhetlig röstning bland S+V+MP"].map(t => el("th", { text: t })))));
     pt.append(el("tbody", {}, ...rms.map(r => {
       const g = v.filter(x => x.rm === r && x.kat !== "ej");
       const n = k => g.filter(x => x.kat === k).length;
@@ -321,7 +321,7 @@ function rita() {
 
   // Markerade voteringar med filter
   const sel = el("select", { id: "filter", "aria-label": "Filtrera markerade voteringar" },
-    el("option", { value: "mot", text: "Olika position + Röstar med SD" }),
+    el("option", { value: "mot", text: "C röstar mot rödgröna (med och utan SD)" }),
     el("option", { value: "alla", text: "Alla voteringar" }),
     ...["olika", "sd", "blandad"].map(k => el("option", { value: k, text: KAT[k].namn })));
   sel.value = "mot";
