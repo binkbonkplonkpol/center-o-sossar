@@ -19,6 +19,7 @@ Den här sidan och koden i repot är byggda i samarbete med [Claude](https://cla
 | C röstar mot rödgröna, men inte med SD | S, V och MP röstar lika, C annorlunda och SD röstar inte som C |
 | Röstar med SD | S, V och MP röstar lika, C röstar med SD |
 | Ej enhetlig röstning bland S+V+MP | S, V och MP röstar inte lika |
+| Ej jämförbar | Något av S, C, V eller MP är splittrat (under 80 % enighet) eller saknar röster |
 
 L, KD och M visas för jämförelsens skull men påverkar inte kategorierna, som bara bygger på S, V, MP, C och SD. Partilösa ledamöter (vildar, `parti = "-"` i API:et) hämtas också och visas som en egen rad (PL) när sådana finns.
 

@@ -122,6 +122,7 @@
     <span><i class="mark diff"></i> C röstar mot rödgröna, men inte med SD</span>
     <span><i class="mark sd"></i> Röstar med SD</span>
     <span><i class="mark bland"></i> Ej enhetlig röstning bland S+V+MP</span>
+    <span><i class="mark ej"></i> Ej jämförbar (något av S, C, V eller MP splittrat eller utan röst)</span>
     <span><i class="cell ja" style="box-shadow:0 0 0 2px var(--surface),0 0 0 5px var(--sel);margin:0 4px"></i> Vald votering</span>
   </div>
 
@@ -282,9 +283,9 @@ function rita() {
     );
   }
 
-  // Remsan: Röstar med SD först, sedan C mot rödgröna utan SD, sedan ej enhetlig röstning och sist resten.
+  // Remsan: Röstar med SD, C mot rödgröna utan SD, ej jämförbara, ej enhetlig röstning bland S+V+MP och sist alla lika.
   // Inom varje grupp visas de senaste voteringarna först.
-  const PRIO = { sd: 0, olika: 1, blandad: 2, lika: 3, ej: 4 };
+  const PRIO = { sd: 0, olika: 1, ej: 2, blandad: 3, lika: 4 };
   visad = [...v].sort((a, b) =>
     PRIO[a.kat] - PRIO[b.kat] ||
     (b.datum || "").localeCompare(a.datum || "") ||
