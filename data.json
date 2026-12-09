@@ -1,7 +1,7 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-12-03T02:24:26+00:00",
- "kontrollerad": "2026-12-08T14:30:06+00:00",
+ "uppdaterad": "2026-12-09T16:50:29+00:00",
+ "kontrollerad": "2026-12-09T16:50:29+00:00",
  "partier": [
   "S",
   "V",
@@ -1239,6 +1239,142 @@
    },
    "titel": "Svenskt bidrag till Natos avskräckning och försvar under 2027",
    "html": "https://data.riksdagen.se/dokument/HE01UFöU1"
+  },
+  {
+   "id": "2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+   "rm": "2026/27",
+   "datum": "2026-12-08",
+   "bet": "FiU1",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01FiU1",
+   "xml": "https://data.riksdagen.se/votering/2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+   "S": {
+    "Ja": 0,
+    "Nej": 89,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 16,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 54,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 8,
+    "position": "Ja"
+   },
+   "titel": "Statens budget 2027 – Rambeslutet",
+   "html": "https://data.riksdagen.se/dokument/HE01FiU1"
+  },
+  {
+   "id": "D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+   "rm": "2026/27",
+   "datum": "2026-12-08",
+   "bet": "FiU1",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01FiU1",
+   "xml": "https://data.riksdagen.se/votering/D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+   "S": {
+    "Ja": 0,
+    "Nej": 89,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 54,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 8,
+    "position": "Ja"
+   },
+   "titel": "Statens budget 2027 – Rambeslutet",
+   "html": "https://data.riksdagen.se/dokument/HE01FiU1"
   }
  ]
 }
