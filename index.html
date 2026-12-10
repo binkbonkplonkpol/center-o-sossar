@@ -228,7 +228,8 @@ function kategori(x) {
 
 // Beteckningar som "1015-1" tolkas som månad+dag-votering nr om titel saknas.
 function namn(x) {
-  if (x.titel) return x.titel;
+  // Ett betänkande kan ha flera voteringar (en per förslagspunkt) med samma titel, så punkten läggs till.
+  if (x.titel) return x.punkt && x.punkt !== "0" ? `${x.titel} (${x.bet} p. ${x.punkt})` : x.titel;
   const m = /^(\d{2})(\d{2})-(\d+)$/.exec(x.bet || "");
   if (m && +m[1] >= 1 && +m[1] <= 12 && +m[2] >= 1 && +m[2] <= 31)
     return `Votering ${m[3]} den ${+m[2]} ${MANADER[+m[1] - 1]}`;
