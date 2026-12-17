@@ -1,7 +1,7 @@
 {
  "kalla": "Sveriges riksdag",
- "uppdaterad": "2026-12-09T16:50:29+00:00",
- "kontrollerad": "2026-12-16T14:27:30+00:00",
+ "uppdaterad": "2026-12-17T09:55:49+00:00",
+ "kontrollerad": "2026-12-17T09:55:49+00:00",
  "partier": [
   "S",
   "V",
@@ -1375,6 +1375,414 @@
    },
    "titel": "Statens budget 2027 – Rambeslutet",
    "html": "https://data.riksdagen.se/dokument/HE01FiU1"
+  },
+  {
+   "id": "15AFB4B8-44B0-4AF2-8360-E6B9A8B7CFB7",
+   "rm": "2026/27",
+   "datum": "2026-12-10",
+   "bet": "CU1",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01CU1",
+   "xml": "https://data.riksdagen.se/votering/15AFB4B8-44B0-4AF2-8360-E6B9A8B7CFB7",
+   "S": {
+    "Ja": 87,
+    "Nej": 0,
+    "Avstår": 1,
+    "Frånvarande": 11,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 18 Samhällsplanering, bostadsförsörjning och byggande samt konsumentpolitik",
+   "html": "https://data.riksdagen.se/dokument/HE01CU1"
+  },
+  {
+   "id": "292B57E0-1B69-48B4-A32F-9F9C6604EF37",
+   "rm": "2026/27",
+   "datum": "2026-12-10",
+   "bet": "SfU1",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01SfU1",
+   "xml": "https://data.riksdagen.se/votering/292B57E0-1B69-48B4-A32F-9F9C6604EF37",
+   "S": {
+    "Ja": 89,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Ja"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 10 Ekonomisk trygghet vid sjukdom och funktionsnedsättning",
+   "html": "https://data.riksdagen.se/dokument/HE01SfU1"
+  },
+  {
+   "id": "C74DB21F-1DAB-42BB-B8E3-341C731BCFD4",
+   "rm": "2026/27",
+   "datum": "2026-12-10",
+   "bet": "SfU4",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01SfU4",
+   "xml": "https://data.riksdagen.se/votering/C74DB21F-1DAB-42BB-B8E3-341C731BCFD4",
+   "S": {
+    "Ja": 2,
+    "Nej": 86,
+    "Avstår": 1,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 52,
+    "Nej": 1,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 8 Migration",
+   "html": "https://data.riksdagen.se/dokument/HE01SfU4"
+  },
+  {
+   "id": "63BC5FD8-3F5F-4808-AAB8-9C185D637C49",
+   "rm": "2026/27",
+   "datum": "2026-12-10",
+   "bet": "UU1",
+   "punkt": "2",
+   "avser": "sakfrågan",
+   "dok_id": "HE01UU1",
+   "xml": "https://data.riksdagen.se/votering/63BC5FD8-3F5F-4808-AAB8-9C185D637C49",
+   "S": {
+    "Ja": 0,
+    "Nej": 89,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 5 Internationell samverkan",
+   "html": "https://data.riksdagen.se/dokument/HE01UU1"
+  },
+  {
+   "id": "6091B285-D28F-4DEF-A7DE-9E9273A4DAE6",
+   "rm": "2026/27",
+   "datum": "2026-12-15",
+   "bet": "UU2",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01UU2",
+   "xml": "https://data.riksdagen.se/votering/6091B285-D28F-4DEF-A7DE-9E9273A4DAE6",
+   "S": {
+    "Ja": 0,
+    "Nej": 89,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 7 Internationellt bistånd",
+   "html": "https://data.riksdagen.se/dokument/HE01UU2"
+  },
+  {
+   "id": "82E75974-EF23-45DD-BE79-EF3FD332C85D",
+   "rm": "2026/27",
+   "datum": "2026-12-15",
+   "bet": "UbU2",
+   "punkt": "1",
+   "avser": "sakfrågan",
+   "dok_id": "HE01UbU2",
+   "xml": "https://data.riksdagen.se/votering/82E75974-EF23-45DD-BE79-EF3FD332C85D",
+   "S": {
+    "Ja": 0,
+    "Nej": 89,
+    "Avstår": 0,
+    "Frånvarande": 10,
+    "position": "Nej"
+   },
+   "V": {
+    "Ja": 0,
+    "Nej": 27,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Nej"
+   },
+   "MP": {
+    "Ja": 0,
+    "Nej": 20,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Nej"
+   },
+   "C": {
+    "Ja": 22,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 3,
+    "position": "Ja"
+   },
+   "L": {
+    "Ja": 17,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "KD": {
+    "Ja": 20,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 2,
+    "position": "Ja"
+   },
+   "M": {
+    "Ja": 63,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 7,
+    "position": "Ja"
+   },
+   "SD": {
+    "Ja": 53,
+    "Nej": 0,
+    "Avstår": 0,
+    "Frånvarande": 9,
+    "position": "Ja"
+   },
+   "titel": "Utgiftsområde 15 Studiestöd",
+   "html": "https://data.riksdagen.se/dokument/HE01UbU2"
   }
  ]
 }
